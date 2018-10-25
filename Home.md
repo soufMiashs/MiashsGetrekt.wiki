@@ -1,1 +1,1 @@
-Le fichier JS est un fichier exemple de la méthode fetch 
+Le fichier JS est un fichier exemple de la requête fetch 
